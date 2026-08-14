@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M150 140 L256 90 L362 140 L390 210 L350 230 L360 540 L152 540 L162 230 L122 210 Z" fill="#7A5C7A"/>
+  <path d="M256 90 L256 540" stroke="#5a3e5a" stroke-width="4" opacity="0.4"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Plum Wrap</text>
+</svg>

@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M160 130 L256 110 L352 130 L380 220 L340 230 L330 550 L182 550 L172 230 L132 220 Z" fill="#8A9199"/>
+  <rect x="230" y="200" width="52" height="20" rx="4" fill="#6e757c"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Slate Knit</text>
+</svg>

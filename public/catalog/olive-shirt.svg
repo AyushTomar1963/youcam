@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M160 130 L256 105 L352 130 L375 210 L340 225 L325 550 L187 550 L172 225 L137 210 Z" fill="#6B7A4A"/>
+  <path d="M210 130 L210 220 M302 130 L302 220" stroke="#4a5532" stroke-width="4"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Olive Shirt</text>
+</svg>

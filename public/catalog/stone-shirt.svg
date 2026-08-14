@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M160 130 L256 105 L352 130 L375 215 L340 230 L328 550 L184 550 L172 230 L137 215 Z" fill="#B8AFA3"/>
+  <path d="M215 130 L215 230 M297 130 L297 230" stroke="#8a8378" stroke-width="4"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Stone Shirt</text>
+</svg>

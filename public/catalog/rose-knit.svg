@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M165 135 L256 110 L347 135 L365 220 L335 235 L325 540 L187 540 L177 235 L147 220 Z" fill="#C9959A"/>
+  <rect x="235" y="200" width="42" height="16" rx="3" fill="#a07078"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Dusty Rose</text>
+</svg>

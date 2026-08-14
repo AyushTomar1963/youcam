@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M130 160 L200 130 L256 150 L312 130 L382 160 L420 240 L370 250 L350 560 L162 560 L142 250 L92 240 Z" fill="#C4A06A"/>
+  <path d="M200 130 L200 250 M312 130 L312 250" stroke="#8a6e3e" stroke-width="5"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Camel Blazer</text>
+</svg>

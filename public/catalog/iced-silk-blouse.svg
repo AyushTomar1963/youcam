@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="512" height="640" fill="#f4f1ec"/>
+  <path d="M156 120 L256 100 L356 120 L400 200 L360 210 L340 560 L172 560 L152 210 L112 200 Z" fill="#6B8CAE"/>
+  <path d="M200 120 Q256 160 312 120" fill="none" stroke="#4a6580" stroke-width="6"/>
+  <text x="256" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3a3a3a">Iced Silk</text>
+</svg>

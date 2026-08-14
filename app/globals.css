@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f7f3ec;
+  --surface: #fffcf7;
+  --wash: #ebe4d8;
+  --ink: #1c1a16;
+  --muted: #6b6560;
+  --line: #ddd5c8;
+  --accent: #1f6f5b;
+  --accent-soft: #d9e8df;
+  --danger: #a33b2d;
+  --foreground: var(--ink);
+  --background: var(--bg);
+}
+
+body {
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--font-sans), "Source Sans 3", system-ui, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
